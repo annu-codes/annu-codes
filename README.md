@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on: React Projects & Portfolio  <br>🤝 I’m looking to collaborate on: Web Development Projects  <br>🧠 I’m currently learning: DSA & Backend Development  <br>💬 Ask me about: HTML, CSS, JavaScript, C++  <br>⚡ Fun fact: I love solving coding problems and building creative UIs  
+🔭 I’m currently working on: React Projects   <br>🤝 I’m looking to collaborate on: Web Development Projects  <br>🧠 I’m currently learning: DSA & Backend Development  <br>💬 Ask me about: HTML, CSS, JavaScript, C++  <br>⚡ Fun fact: I love solving coding problems and building creative UIs  
 
 
 
@@ -38,7 +38,9 @@
 
 🏆 Winner – Internal Smart India Hackathon  
 📜 Entrepreneurship Course – NITI Aayog  
+👉 GSSoC Contributor / Selected – GirlScript Summer of Code
 💻 Active on LeetCode (DSA Practice)  
+
 ## 🎯 Goals:
 
 🚀 Become a Full Stack Developer  
